@@ -35,7 +35,7 @@ babel==2.16.0
     # via jupyterlab-server
 beautifulsoup4==4.12.3
     # via nbconvert
-bleach==6.2.0
+bleach[css]==6.2.0
     # via nbconvert
 certifi==2024.2.2
     # via
@@ -215,7 +215,7 @@ namex==0.0.8
     #   keras-core
 nbclient==0.10.1
     # via nbconvert
-nbconvert==7.16.4
+nbconvert==7.17.2
     # via jupyter-server
 nbformat==5.10.4
     # via
@@ -428,7 +428,7 @@ terminado==0.18.1
 threadpoolctl==3.5.0
     # via scikit-learn
 tinycss2==1.4.0
-    # via nbconvert
+    # via bleach
 tomli==2.2.1
     # via jupyterlab
 torch==2.5.0
