@@ -35,7 +35,7 @@ babel==2.16.0
     # via jupyterlab-server
 beautifulsoup4==4.12.3
     # via nbconvert
-bleach==6.2.0
+bleach==6.4.0
     # via nbconvert
 certifi==2024.2.2
     # via
